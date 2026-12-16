@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goofy — goofy.new.cd</title>
+  <meta name="description" content="Goofy 的個人小站：home lab、旅行計劃同遊戲記錄。">
+  <style>
+    :root { color-scheme: dark; --bg:#0d1117; --card:#161b22; --text:#e6edf3; --muted:#9da7b3; --accent:#58a6ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:radial-gradient(circle at top, #1c2b3a, var(--bg) 55%); color:var(--text); min-height:100vh; }
+    main { width:min(880px, calc(100% - 32px)); margin:0 auto; padding:72px 0; }
+    .eyebrow { color:var(--accent); letter-spacing:.14em; text-transform:uppercase; font-size:.82rem; font-weight:700; }
+    h1 { font-size:clamp(2.6rem, 8vw, 5rem); line-height:1; margin:.35rem 0 1rem; }
+    .lead { font-size:1.18rem; line-height:1.8; color:var(--muted); max-width:42rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-top:36px; }
+    article { background:color-mix(in srgb, var(--card) 92%, transparent); border:1px solid #30363d; border-radius:18px; padding:22px; }
+    h2 { margin:.2rem 0 .6rem; font-size:1.15rem; }
+    p { line-height:1.7; color:var(--muted); }
+    footer { margin-top:42px; color:var(--muted); font-size:.92rem; }
+    code { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">goofy.new.cd</div>
+    <h1>你好，我係 Goofy。</h1>
+    <p class="lead">呢度係我嘅個人小站。用嚟放實驗、記錄同將來想公開分享嘅嘢。</p>
+
+    <section class="grid" aria-label="興趣">
+      <article>
+        <h2>Home Lab</h2>
+        <p>Proxmox、Docker 同自架服務。目標係簡單、穩定，同埋唔好半夜出事要起身救火。</p>
+      </article>
+      <article>
+        <h2>旅行計劃</h2>
+        <p>鍾意將行程、交通同預算計清楚先出發，玩嗰陣就可以專心玩。</p>
+      </article>
+      <article>
+        <h2>遊戲</h2>
+        <p>研究 build、試新玩法，同朋友一齊開服都係樂趣之一。</p>
+      </article>
+    </section>
+
+    <footer>Hosted with GitHub Pages · <code>goofy.new.cd</code></footer>
+  </main>
+</body>
+</html>
